@@ -1,8 +1,8 @@
 === B Timeline - Create And Display Timeline Contents ===
-Contributors: abuhayat, shehabulislam
+Contributors: bplugins, shehabulislam
 Tags: timeline, vertical timeline, horizontal timeline, story line
 Requires at least: 5.4
-Tested up to: 6.3
+Tested up to: 6.5.3
 Stable tag: 1.0.4
 Requires PHP: 7.1
 Donate link: https://www.buymeacoffee.com/abuhayat
