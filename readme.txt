@@ -2,8 +2,8 @@
 Contributors: bplugins, shehabulislam
 Tags: timeline, vertical timeline, horizontal timeline, story line
 Requires at least: 5.4
-Tested up to: 6.5.3
-Stable tag: 1.0.4
+Tested up to: 6.6.1
+Stable tag: 1.0.6
 Requires PHP: 7.1
 Donate link: https://www.buymeacoffee.com/abuhayat
 License: GPLv2 or later
@@ -74,6 +74,9 @@ e.g.
 
 
 == Changelog ==
+
+= 1.0.6 - 3 Aug, 2024 =
+* Fixed: Bar Background
 
 = 1.0.4 - 5 Sep, 2023 =
 * Add media button to editor

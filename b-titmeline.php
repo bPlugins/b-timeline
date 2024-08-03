@@ -3,7 +3,7 @@
  * Plugin Name: B Timeline
  * Plugin URI:  https://bplugins.com/
  * Description: Easily display interactive Data Timeline.
- * Version: 1.0.5
+ * Version: 1.0.6
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -16,7 +16,7 @@ if (!defined('ABSPATH')) {
 }
 // SOME INITIAL SETUP
 define('BPTL_PLUGIN_DIR', plugin_dir_url( __FILE__ ));
-define('BPTL_VER', '1.0.5');
+define('BPTL_VER', '1.0.6');
 
 // LOAD PLUGIN TEXT-DOMAIN
 function bptl_load_textdomain(){
@@ -107,13 +107,13 @@ function bptl_shortcode( $atts ) {
         border: 5px solid <?php echo esc_attr($bptl_datas['bar_dot_color']);?>;
         }
         <?php echo '#btimeline-'.esc_attr($id); ?> .timeline--horizontal .timeline-divider,
-        <?php echo esc_attr($id); ?> .timeline:not(.timeline--horizontal)::before  {
+        <?php echo '#btimeline-'.esc_attr($id); ?> .timeline:not(.timeline--horizontal)::before  {
         background-color: <?php echo esc_attr($bptl_datas['bar_bg_color']);?>;}
 
-        <?php echo esc_attr($id); ?> .timeline__item--left .timeline__content::before {
+        <?php echo '#btimeline-'.esc_attr($id); ?> .timeline__item--left .timeline__content::before {
         border-left: 11px solid <?php echo esc_attr($bptl_datas['item_border_color']);?>;}
 
-        <?php echo esc_attr($id); ?> .timeline__item--right .timeline__content::before {
+        <?php echo '#btimeline-'.esc_attr($id); ?> .timeline__item--right .timeline__content::before {
             border-right: 12px solid <?php echo esc_attr($bptl_datas['item_border_color']);?>;
         }
         <?php echo '#btimeline-'.esc_attr($id); ?> .timeline__item--left .timeline__content::after {
