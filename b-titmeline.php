@@ -4,7 +4,7 @@
  * Plugin URI:  https://bplugins.com/
  * Description: Easily display interactive Data Timeline.
  * Version: 1.0.6
- * Author: bPlugins LLC
+ * Author: bPlugins
  * Author URI: http://bplugins.com
  * License: GPLv3
  * Text Domain:  b-timeline
