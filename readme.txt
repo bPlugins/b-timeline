@@ -2,7 +2,7 @@
 Contributors: bplugins, shehabulislam
 Tags: timeline, vertical timeline, horizontal timeline, story line
 Requires at least: 5.4
-Tested up to: 6.7
+Tested up to: 6.6.1
 Stable tag: 1.0.6
 Requires PHP: 7.1
 Donate link: https://www.buymeacoffee.com/abuhayat
@@ -74,6 +74,9 @@ e.g.
 
 
 == Changelog ==
+
+= 1.0.7 - 7 Nov, 2024 =
+* Feature: option to show timeline only on top/right/bottom/left 
 
 = 1.0.6 - 3 Aug, 2024 =
 * Fixed: Bar Background
