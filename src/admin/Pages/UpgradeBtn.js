@@ -39,7 +39,7 @@ const UpgradeBtn = () => {
     <span className="button-glow"></span>
     <span className="button-content">
       <Sparkles className="sparkle-icon" />
-      Upgrade to Pro
+      Buy Now
     </span>
   </button>
 }
