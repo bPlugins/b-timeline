@@ -94,6 +94,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.1.5 - 19 May 2025 =
+* Fixed Mobile view issue
+
 = 1.1.4 - 24 April 2025 =
 * Fixed textdomain issues and seo issue
 
