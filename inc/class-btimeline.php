@@ -270,9 +270,17 @@ class BTimeline {
     }
 
     public static function do_redirect_to_dashboard() {
+        $isTimelineBlockPro = false;
+        if (function_exists('tlgb_fs')) {
+            $isTimelineBlockPro = tlgb_fs()->can_use_premium_code();
+        }
         if (get_option('bptl_do_activation_redirect')) {
             delete_option('bptl_do_activation_redirect');
-            if (!is_network_admin() &&!isset($_GET['activate-multi'])) {
+            if (!is_network_admin() && !isset($_GET['activate-multi'])) {
+                if((is_plugin_active('timeline-block-block/plugin.php') || is_plugin_active('timeline-block-block-pro/plugin.php')) && $isTimelineBlockPro) {
+                    wp_safe_redirect(admin_url('edit.php?post_type=timeline_block&page=tlgb-dashboard#/welcome'));
+                    exit;
+                }
                 wp_safe_redirect(admin_url('edit.php?post_type=btimeline&page=dashboard#/dashboard'));
                 exit;
             }

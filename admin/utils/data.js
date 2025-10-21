@@ -34,6 +34,10 @@ export const dashboardInfo = (info) => {
 
 export const changelogs = [
   {
+    version: "1.1.7 - 21 October 2025",
+    list: ["Fixed conflict issues and updated demos"],
+  },
+  {
     version: "1.1.6 - 16 September 2025",
     list: ["Add Modern Dashboard"],
   },
@@ -102,7 +106,23 @@ export const demoInfo = {
   demos: [
     {
       icon: "",
-      title: "Default Timeline",
+      title: "Vertical B Timeline",
+      description: "",
+      category: "",
+      type: "iframe",
+      url: "https://demo.bplugins.com/demo/vertical-timeline/",
+    },
+    {
+      icon: "",
+      title: "Horizontal B Timeline",
+      description: "",
+      category: "",
+      type: "iframe",
+      url: "https://demo.bplugins.com/demo/horizontal-timeline/",
+    },
+    {
+      icon: "",
+      title: "Block Default Timeline",
       description: "",
       category: "",
       type: "iframe",
@@ -110,7 +130,7 @@ export const demoInfo = {
     },
     {
       icon: "",
-      title: "Default Customized Timeline",
+      title: "Block Customized Timeline",
       description: "",
       category: "",
       type: "iframe",
@@ -163,6 +183,14 @@ export const demoInfo = {
       category: "",
       type: "iframe",
       url: "https://bblockswp.com/demo/timeline-block-theme-6-pro/",
+    },
+    {
+      icon: "",
+      title: "Template 7",
+      description: "",
+      category: "",
+      type: "iframe",
+      url: "https://bblockswp.com/demo/timeline-block-theme-7-pro/",
     },
   ],
 };

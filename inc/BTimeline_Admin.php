@@ -17,16 +17,23 @@ class BTimelineAdmin {
     }
 
     public static function register_post_type() {
+
+        $isTimelineBlockPro = true;
+        if (function_exists('tlgb_fs') && tlgb_fs()->can_use_premium_code()) {
+            $isTimelineBlockPro = false;
+        }
+
+
         $labels = array(
-            'name' => __('B-Timeline', 'b-timeline'),
-            'menu_name' => __('B-Timeline', 'b-timeline'),
+            'name' => __('B-Timeline', 'b-timeline') ,
+            'menu_name' => ((is_plugin_active('timeline-block-block/plugin.php') || is_plugin_active('timeline-block-block-pro/plugin.php')) && $isTimelineBlockPro) ? __('B-Timeline  - Lagacy', 'b-timeline') : __('B-Timeline', 'b-timeline'),
             'name_admin_bar' => __('B-Timeline', 'b-timeline'),
             'add_new' => __('Add New', 'b-timeline'),
             'add_new_item' => __('Add New ', 'b-timeline'),
             'new_item' => __('New Timeline ', 'b-timeline'),
             'edit_item' => __('Edit Timeline ', 'b-timeline'),
             'view_item' => __('View Timeline ', 'b-timeline'),
-            'all_items' => __('All Timeline', 'b-timeline'),
+            'all_items' =>__('All Timeline', 'b-timeline'),
             'not_found' => __('Sorry, we couldn\'t find the Feed you are looking for.')
         );
         $args = array(

@@ -3,7 +3,7 @@ Contributors: bplugins, shehabulislam, taninrahman
 Tags: timeline, vertical timeline, horizontal timeline, story line
 Requires at least: 6.5+
 Tested up to: 6.8.1
-Stable tag: 1.1.6
+Stable tag: 1.1.7
 Requires PHP: 7.1
 Donate link: https://www.buymeacoffee.com/abuhayat
 License: GPLv2 or later
@@ -25,7 +25,7 @@ B-Timeline is a liteweight WordPress plugin that lets you create and display tim
 
 = Pro Features =
 - **Add Powerful Gutenberg Block**: You can use a powerful gutenberg block with a lot of features which is easy to use and customize.
-- **Six Extra Themes**: Access six more professionally designed themes, some themes supporting both horizontal and vertical layouts.
+- **Seven Extra Themes**: Access six more professionally designed themes, some themes supporting both horizontal and vertical layouts.
 - **Classic Editor for Descriptions**: Edit timeline descriptions beautifully with the integrated classic editor, providing advanced formatting options.
 - **Customizable Icons**: Add unique icons to your timeline items and style them to create a polished, professional look.
 - **Enhanced Customization Options**: Fine-tune every aspect of your timeline for ultimate design control.
@@ -97,6 +97,9 @@ Please report security bugs found in the source code of the B Timeline – Creat
 
 
 == Changelog ==
+
+= 1.1.7 - 21 October 2025 =
+* Fixed conflict issues and updated demos
 
 = 1.1.6 - 16 September 2025 =
 * Add Modern Dashboard
