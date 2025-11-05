@@ -5,12 +5,11 @@ import FSCheckoutButton from "../../../bpl-tools/Admin/FSCheckoutButton/FSChecko
 import FSCheckoutForm from "../../../bpl-tools/Admin/FSCheckoutForm/FSCheckoutForm";
 import Pricing from "../../../bpl-tools/Admin/Pricing/Pricing";
 import FeatureCompare from "../../../bpl-tools/Admin/FeatureCompare/FeatureCompare";
-// import PopularPlugins from "../../../bpl-tools/Admin/";
 
 import Layout from "./Layout";
 import { demoInfo, featureCompareInfo, pricingInfo } from "../utils/data";
 import Welcome from "./Welcome";
-import PopularPlugins from "./PopularPlugins";
+import Button from "../../../bpl-tools/Components/Button/Button";
 
 const App = (props) => {
   const { name, isPremium, freemius } = props;
@@ -28,16 +27,7 @@ const App = (props) => {
               path="demos"
               element={
                 <ListDemos demoInfo={demoInfo} {...props}>
-                  {!isPremium && (
-                    <FSCheckoutButton
-                      {...{
-                        freemius,
-                        options: { title: name },
-                      }}
-                    >
-                      Buy Now
-                    </FSCheckoutButton>
-                  )}
+                  {!isPremium && <Button href="#pricing">Buy Now</Button>}
                 </ListDemos>
               }
             />

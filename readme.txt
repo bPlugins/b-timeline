@@ -3,7 +3,7 @@ Contributors: bplugins, shehabulislam, taninrahman
 Tags: timeline, vertical timeline, horizontal timeline, story line
 Requires at least: 6.5+
 Tested up to: 6.8.1
-Stable tag: 1.1.7
+Stable tag: 1.1.8
 Requires PHP: 7.1
 Donate link: https://www.buymeacoffee.com/abuhayat
 License: GPLv2 or later
@@ -97,6 +97,9 @@ Please report security bugs found in the source code of the B Timeline – Creat
 
 
 == Changelog ==
+
+= 1.1.8 - 5 November 2025 = 
+* updated dashboard
 
 = 1.1.7 - 21 October 2025 =
 * Fixed conflict issues and updated demos

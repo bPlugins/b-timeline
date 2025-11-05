@@ -34,6 +34,10 @@ export const dashboardInfo = (info) => {
 
 export const changelogs = [
   {
+    version: "1.1.8 - 5 November 2025 ",
+    list: ["Updated dashboard"],
+  },
+  {
     version: "1.1.7 - 21 October 2025",
     list: ["Fixed conflict issues and updated demos"],
   },
@@ -332,9 +336,10 @@ export const pricingInfo = {
     },
   ],
   features: [
+    "ShortCode Supported",
     "Powerful Gutenberg Block",
     "Add Classic Editor for Timeline Description",
-    "6 Brand New Unique Timeline Templates",
+    "7 Brand New Unique Timeline Templates",
     "Responsive Design",
     "Customization Options for All Templates",
   ],

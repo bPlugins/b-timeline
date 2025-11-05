@@ -3,24 +3,15 @@ import Changelog from "../../../bpl-tools//Admin/Changelog/Changelog";
 import Overview from "../../../bpl-tools/Admin/Overview/Overview";
 
 import { changelogs } from "../utils/data";
+import Button from "../../../bpl-tools/Components/Button/Button";
 
 const Welcome = (props) => {
-  const { name, isPremium, freemius } = props;
+  const { isPremium } = props;
 
   return (
     <>
       <Overview {...props}>
-        {!isPremium && (
-          <FSCheckoutButton
-            {...{
-              freemius,
-              options: { title: name },
-              buttonProps: { variant: "secondary" },
-            }}
-          >
-            Buy Now
-          </FSCheckoutButton>
-        )}
+        {!isPremium && <Button href="#pricing">Buy Now</Button>}
       </Overview>
 
       <Changelog changelogs={changelogs} {...props} />
