@@ -12,7 +12,7 @@ $prefix = '_bptimeline_';
 // Create a metabox
 //
 CSF::createMetabox($prefix, array(
-  'title' => 'B-Timeline Options',
+  'title' => 'Timeline Options',
   'post_type' => 'btimeline',
   'show_restore' => true,
 ));

@@ -1,4 +1,3 @@
-import FSCheckoutButton from "../../../bpl-tools/Admin/FSCheckoutButton/FSCheckoutButton";
 import Changelog from "../../../bpl-tools//Admin/Changelog/Changelog";
 import Overview from "../../../bpl-tools/Admin/Overview/Overview";
 

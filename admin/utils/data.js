@@ -6,10 +6,10 @@ export const dashboardInfo = (info) => {
   const proSuffix = isPremium ? " Pro" : "";
 
   return {
-    name: `B Timeline${proSuffix}`,
-    displayName: `B Timeline${proSuffix} - Vertical and Horizontal Timeline Layouts`,
+    name: `Timeline${proSuffix}`,
+    displayName: `Timeline${proSuffix} - Vertical and Horizontal Timeline Layouts`,
     description:
-      "B-Timeline is a liteweight WordPress plugin that lets you create and display timeline in any Posts / Pages/ Widget .The plugin is very easy to use and anyone can use the plugin easily without any technical knowledge.",
+      "Timeline is a liteweight WordPress plugin that lets you create and display timeline in any Posts / Pages/ Widget .The plugin is very easy to use and anyone can use the plugin easily without any technical knowledge.",
     slug,
     logo: `https://ps.w.org/${slug}/assets/icon-128x128.png`,
     banner: `https://ps.w.org/${slug}/assets/banner-772x250.png`,
@@ -33,6 +33,14 @@ export const dashboardInfo = (info) => {
 };
 
 export const changelogs = [
+  {
+    version: "2.0.0 - 25 January 2026",
+    list: ["Fixed horizontal timeline issue", "Optimized plugin files"],
+  },
+  {
+    version: "1.1.9 - 15 November 2025",
+    list: ["Fixed Issues"],
+  },
   {
     version: "1.1.8 - 5 November 2025 ",
     list: ["Updated dashboard"],
@@ -110,7 +118,7 @@ export const demoInfo = {
   demos: [
     {
       icon: "",
-      title: "Vertical B Timeline",
+      title: "Vertical Timeline",
       description: "",
       category: "",
       type: "iframe",
@@ -118,7 +126,7 @@ export const demoInfo = {
     },
     {
       icon: "",
-      title: "Horizontal B Timeline",
+      title: "Horizontal Timeline",
       description: "",
       category: "",
       type: "iframe",
