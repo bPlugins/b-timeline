@@ -1,9 +1,9 @@
 === Timeline – Vertical and Horizontal Timeline Layouts ===
-Contributors: bplugins, shehabulislam, taninrahman
+Contributors: bplugins, shehabulislam, taninrahman, prosanta10
 Tags: timeline, vertical timeline, horizontal timeline, roadmap, storytelling
 Requires at least: 6.6+
 Tested up to: 6.9
-Stable tag: 2.0.1
+Stable tag: 2.0.2
 Requires PHP: 7.1
 Donate link: https://www.buymeacoffee.com/abuhayat
 License: GPLv2 or later
@@ -11,7 +11,7 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
 Create stunning vertical or horizontal timelines to showcase stories, events, milestones, and memories on any WordPress site — no coding needed.
 
-
+ 
 == Description ==
 
 **The Most User-Friendly Timeline Plugin for WordPress – Loved by Thousands.**
@@ -132,6 +132,9 @@ Please report security bugs found in the source code of the Timeline – Create 
 
 
 == Changelog ==
+
+= 2.0.2 - 8 April 2026 =
+* Fixed Issues 
 
 = 2.0.1 - 24 February 2026 =
 * **Update:** Redesigned the full settings layout and improved the admin dashboard interface.

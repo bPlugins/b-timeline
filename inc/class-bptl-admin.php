@@ -176,7 +176,7 @@ if(!class_exists('BTimelineAdmin')){
 					'hasPro' => false,
 					// 'nonce' => wp_create_nonce( 'apbCreatePage' ),
 					// 'licenseActiveNonce' => wp_create_nonce( 'bPlLicenseActivation' )
-				] ) ); ?>'
+				] ) ); ?>'>
             </div>
             <?php
         }
