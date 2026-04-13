@@ -29,4 +29,3 @@ BTimeline::instance();
 // Redirect to Dashboard After Activation
 register_activation_hook(__FILE__, ['BTimeline', 'activation_redirect']);
 add_action('admin_init', ['BTimeline', 'do_redirect_to_dashboard']);
-=

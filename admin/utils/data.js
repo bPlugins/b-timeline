@@ -36,9 +36,9 @@ export const dashboardInfo = (info) => {
     licenseActiveNonce,
     changelogs: [
       {
-        version: "2.0.2 - 8 April 2026",
+        version: "2.0.2 - 11 April 2026",
         type: "fix",
-        list: ["Fixed Issues"],
+        list: ["Fixed Issues", "Updated Pro Version- Add New Theme & Animation Features"],
       },
       {
         version: "2.0.1 - 24 February 2026 ",
@@ -101,7 +101,8 @@ export const dashboardInfo = (info) => {
       "Nine extra professional theme designs.",
       "Classic Editor for advanced formatting.",
       "Customizable and styled timeline icons.",
-      "Advanced tools for ultimate design control."
+      "Advanced tools for ultimate design control.",
+      "Add New Animation Features"
     ],
     startButton: {
       label: 'Start Now',

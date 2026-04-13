@@ -40,12 +40,13 @@ Upgrade to **Timeline Pro** and access advanced customization, premium themes, a
 **What’s Included in the Pro Version?**
 
 - **Powerful Gutenberg Block**: Build and customize timelines visually inside the Block Editor.
-- **Seven Extra Themes**: Professionally designed templates including dual-orientation themes.
+- **Nine Extra Themes**: Professionally designed templates including dual-orientation themes.
 - **Classic Editor for Descriptions**: Format descriptions beautifully with rich text support.
 - **Customizable Icons**:  Add icons to timeline items and style them exactly how you want.
 - **Advanced Styling Options**:  Add icons to timeline items and style them exactly how you want.
 - **Customizable Icons**:  Add icons to timeline items and style them exactly how you want.
 - **Enhanced Layout Controls**:  Adjust every detail for a polished, professional timeline.
+- **Animation**: Add animation to your timeline items.
 - **Enhanced Customization Options**: Fine-tune every aspect of your timeline for ultimate design control.
 
 
@@ -129,12 +130,15 @@ Please report security bugs found in the source code of the Timeline – Create 
 8. Template 5
 9. Template 6
 10. Template 7
+11. Template 8
+12. Template 9
 
 
 == Changelog ==
 
-= 2.0.2 - 8 April 2026 =
-* Fixed Issues 
+= 2.0.2 - 13 April 2026 =
+* **Update:** Premium Version- Add animation options and two new theme.
+* **Fixed:** Responsive issue.
 
 = 2.0.1 - 24 February 2026 =
 * **Update:** Redesigned the full settings layout and improved the admin dashboard interface.
