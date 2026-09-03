@@ -1,10 +1,10 @@
 === Timeline – Vertical and Horizontal Timeline Layouts ===
 Contributors: bplugins, shehabulislam, taninrahman, prosanta10
 Tags: timeline, vertical timeline, horizontal timeline, roadmap, storytelling
-Requires at least: 6.6+
-Tested up to: 6.9
-Stable tag: 2.0.2
-Requires PHP: 7.1
+Requires at least: 6.5
+Tested up to: 7.1
+Stable tag: 2.0.3
+Requires PHP: 7.4
 Donate link: https://www.buymeacoffee.com/abuhayat
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -47,7 +47,10 @@ Upgrade to **Timeline Pro** and access advanced customization, premium themes, a
 - **Customizable Icons**:  Add icons to timeline items and style them exactly how you want.
 - **Enhanced Layout Controls**:  Adjust every detail for a polished, professional timeline.
 - **Animation**: Add animation to your timeline items.
-- **Enhanced Customization Options**: Fine-tune every aspect of your timeline for ultimate design control.
+- **Dynamic Post Timeline block**: create timelines dynamically from any custom post type, filtered by taxonomy, terms, and author.
+- **Accordion Timeline block**: collapsible groups of steps with custom status markers and interactive toggle.
+- **Company History Timeline block**: interactive year card with clickable year rail and auto-slide navigation.
+- **new feature blocks**: Career Timeline, Media Story Timeline, Event Schedule, Roadmap Timeline, and Year Navigator.
 
 
 👉 **[Upgrade to PRO](https://bplugins.com/products/b-timeline/pricing)**
@@ -135,6 +138,14 @@ Please report security bugs found in the source code of the Timeline – Create 
 
 
 == Changelog ==
+
+= 2.0.3 - 02 September 2026 =
+* **Fixed:** Mobile layout no longer depends on JavaScript alone — the stacked layout is now defined in CSS at the 600px breakpoint.
+* **Update:** Add Live Preview in Settings Page
+* Add New Dynamic Post Timeline block (Pro) — create timelines dynamically from any custom post type, filtered by taxonomy, terms, and author (Pro).
+* Add New Accordion Timeline block (Pro) — collapsible groups of steps with custom status markers and interactive toggle (Pro).
+* Add New Company History Timeline block (Pro) — interactive year card with clickable year rail and auto-slide navigation (Pro).
+* Add New new feature blocks including Career Timeline (Pro), Media Story Timeline (Pro), Event Schedule (Pro), Roadmap Timeline (Pro), and Year Navigator (Pro).
 
 = 2.0.2 - 13 April 2026 =
 * **Update:** Premium Version- Add animation options and two new theme.
